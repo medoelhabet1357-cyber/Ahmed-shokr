@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Shokr | التواصل الاجتماعي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Cinzel:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1a1508 0%, #080808 55%, #000000 100%);
+      color: #f5d77f;
+      font-family: 'Cairo', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: linear-gradient(145deg, #111111, #090909);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 26px;
+      padding: 32px 22px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85), 0 0 25px rgba(212, 175, 55, 0.12);
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f9e29c, #d4af37, #8a6d1c);
+      padding: 3px;
+      box-shadow: 0 0 22px rgba(212, 175, 55, 0.4);
+      overflow: hidden;
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 26px;
+      font-weight: 800;
+      background: linear-gradient(to right, #f9e29c, #d4af37, #f9e29c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+      letter-spacing: 0.8px;
+    }
+
+    .subtitle {
+      color: #b8a369;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    .save-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 22px;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #e6c35c, #b88d1e);
+      color: #0b0b0b;
+      font-family: 'Cairo', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+    }
+
+    .save-btn:active {
+      transform: scale(0.98);
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .link-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      background: #141414;
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 15px;
+      color: #f5d77f;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      transition: all 0.25s ease;
+    }
+
+    .link-item:hover, .link-item:active {
+      background: rgba(212, 175, 55, 0.14);
+      border-color: #f5d77f;
+      transform: translateY(-2px);
+    }
+
+    .link-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .link-left i {
+      font-size: 21px;
+      width: 26px;
+      text-align: center;
+      color: #d4af37;
+    }
+
+    .arrow {
+      font-size: 13px;
+      color: #9e8749;
+    }
+
+    .footer {
+      margin-top: 26px;
+      font-size: 12px;
+      color: #7a693b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="avatar">
+      <img src="ahmed.jpg" alt="Ahmed Shokr" class="avatar-img">
+    </div>
+
+    <h1>Ahmed Shokr</h1>
+    <p class="subtitle">تواصل معي مباشرة عبر المنصات التالية</p>
+
+    <button class="save-btn" onclick="saveContact()">
+      <i class="fa-solid fa-address-card"></i>
+      حفظ جهة الاتصال
+    </button>
+
+    <div class="links">
+      <a class="link-item" href="https://wa.me/201095464484" target="_blank" rel="noopener">
+        <span class="link-left">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>واتساب (WhatsApp)</span>
+        </span>
+        <i class="fa-solid fa-chevron-left arrow"></i>
+      </a>
+
+      <a class="link-item" href="tel:+201095464484">
+        <span class="link-left">
+          <i class="fa-solid fa-phone"></i>
+          <span>اتصال مباشر (01095464484)</span>
+        </span>
+        <i class="fa-solid fa-chevron-left arrow"></i>
+      </a>
+
+      <a class="link-item" href="https://www.facebook.com/share/1KTF4d1dwN/" target="_blank" rel="noopener">
+        <span class="link-left">
+          <i class="fa-brands fa-facebook"></i>
+          <span>فيسبوك (Facebook)</span>
+        </span>
+        <i class="fa-solid fa-chevron-left arrow"></i>
+      </a>
+
+      <a class="link-item" href="https://www.instagram.com/ahmed_shokr_99?gwpx=MW83bGFsOWVvMXMzNw==" target="_blank" rel="noopener">
+        <span class="link-left">
+          <i class="fa-brands fa-instagram"></i>
+          <span>إنستجرام (Instagram)</span>
+        </span>
+        <i class="fa-solid fa-chevron-left arrow"></i>
+      </a>
+
+      <a class="link-item" href="https://www.tiktok.com/@ahmed.shokr08?_r=1&_t=ZS-9Bz7AkVgFnE" target="_blank" rel="noopener">
+        <span class="link-left">
+          <i class="fa-brands fa-tiktok"></i>
+          <span>تيك توك (TikTok)</span>
+        </span>
+        <i class="fa-solid fa-chevron-left arrow"></i>
+      </a>
+
+      <a class="link-item" href="https://www.snapchat.com/add/hmd_shkr6262?share_id=r_NSDdaOXV0&locale=ar-EG" target="_blank" rel="noopener">
+        <span class="link-left">
+          <i class="fa-brands fa-snapchat"></i>
+          <span>سناب شات (Snapchat)</span>
+        </span>
+        <i class="fa-solid fa-chevron-left arrow"></i>
+      </a>
+    </div>
+
+    <div class="footer">Ahmed Shokr &copy; 2026</div>
+  </div>
+
+  <script>
+    function saveContact() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Shokr;Ahmed;;;",
+        "FN:Ahmed Shokr",
+        "TEL;TYPE=CELL,VOICE:+201095464484",
+        "URL:https://www.facebook.com/share/1KTF4d1dwN/",
+        "END:VCARD"
+      ].join("\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Ahmed_Shokr.vcf";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+
+</body>
+</html>
